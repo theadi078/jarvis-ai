@@ -1,0 +1,8 @@
+{
+  "theme": "dark",
+  "voice_rate": 180,
+  "ai_provider": "ollama",
+  "always_listening": true,
+  "startup_greeting": true,
+  "notifications": true
+}
